@@ -1,0 +1,504 @@
+/* Global Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #a86fe4, #2575fc);
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    max-height: 70px;
+}
+
+h1 {
+    font-size: 2rem;
+    margin: 0;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Navigation Bar */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    margin-bottom: 1px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+    padding: 12px 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+/* Sections */
+section {
+    padding: 80px 10%;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Home Section */
+.hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 33000px;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 3300px;
+    display: block;
+    margin: 0 auto;
+    transition: transform 0.5s ease-in-out;
+    
+}
+
+.hero:hover img {
+    transform: scale(1.05);
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.hero-text h2 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    margin: 10px 0 0;
+}
+
+/* About Section */
+
+#about {
+    background: linear-gradient(135deg, #eef2f3, #d9e7ff);
+    padding: 80px 10%;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    border-radius: 20px;
+}
+
+#about h2 {
+    font-size: 1.9rem;
+    margin-bottom: 20px;
+    color: #2575fc;
+}
+
+.about-container {
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    align-items: center;
+    gap: 30px;
+    max-width: 6000px;
+}
+
+.about-text {
+    max-width: 800px;
+    text-align: center;
+}
+
+.about-text p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.about-image img {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.about-image img:hover {
+    transform: scale(1.05);
+}
+
+/* Why Choose Us */
+.why-choose-us {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.why-choose-us h3 {
+    font-size: 1.9rem;
+    color: #2575fc;
+}
+
+.why-choose-us ul {
+    list-style: none;
+    padding: 0;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.why-choose-us ul li {
+    font-size: 1.1rem;
+    color: #555;
+    margin: 10px 0;
+    padding-left: 20px;
+    position: relative;
+}
+
+.why-choose-us ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #2575fc;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .why-choose-us ul {
+        text-align: center;
+    }
+
+    .about-image img {
+        max-width: 100%;
+    }
+}
+
+
+/* Achievements Section */
+/* Achievements Section */
+#achievement {
+    text-align: center;
+    padding: 80px 10%;
+    background: linear-gradient(135deg, #eef2f3, #d9e7ff);
+    border-radius: 10px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    border-radius: 20px;
+}
+
+#achievement h2 {
+    font-size: 2rem;
+    color: #2575fc;
+    margin-bottom: 20px;
+}
+
+#achievement p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.achievement-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.achievement-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.achievement-card img {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.achievement-card h3 {
+    font-size: 1.8rem;
+    color: #6a11cb;
+    margin: 10px 0;
+}
+
+.achievement-card p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Contact Section Layout */
+.contact-container {
+    width: 100%;
+    max-width: 1000px; /* Controls overall width of map and form */
+    margin: 0 auto;
+}
+
+.map-container {
+    width: 100%;
+    height: 400px;
+    margin-bottom: 20px;
+}
+
+/* Contact Form Styling */
+form {
+    width: 100%; /* Matches map width */
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+input, textarea {
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 1rem;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+button {
+    background: #2575fc;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+    background: #6a11cb;
+    transform: scale(1.05);
+}
+
+
+/* Footer Styles */
+footer {
+    background: linear-gradient(135deg, #1a1a1a, #333);
+    color: white;
+    padding: 60px 8%;
+    text-align: center;
+    box-shadow: 0px -4px 15px rgba(0, 0, 0, 0.3);
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 260px;
+    text-align: left;
+}
+
+.footer-section h2,
+.footer-section h3 {
+    color: #f8f8f8;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.footer-section p {
+    color: #ddd;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Logo Styling */
+.footer-logo {
+    width: 120px;
+    margin-bottom: 15px;
+    filter: drop-shadow(2px 2px 5px rgba(255, 255, 255, 0.2));
+}
+
+/* Links Styling */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 12px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: #bbb;
+    font-size: 1rem;
+    transition: color 0.3s ease-in-out, transform 0.2s;
+    display: inline-block;
+}
+
+.footer-section ul li a:hover {
+    color: #fff;
+    transform: translateX(5px);
+    text-decoration: underline;
+}
+
+/* Subscription Form */
+.footer-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 550px;
+}
+
+.footer-section input {
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+    font-size: 1rem;
+    background: #444;
+    color: #e5deed;
+    outline: none;
+    transition: background 0.3s;
+    margin-right: 20px;
+}
+
+.footer-section input:focus {
+    background: #555;
+    
+}
+
+.footer-section button {
+    background: linear-gradient(135deg, #2575fc, #6a11cb);
+    color: white;
+    border: none;
+    padding: 14px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+.footer-section button:hover {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    transform: scale(1.06);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    margin-top: 40px;
+    border-top: 1px solid #555;
+    padding-top: 20px;
+    font-size: 0.9rem;
+}
+
+.footer-bottom p {
+    color: #bbb;
+}
+
+.footer-bottom a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.2s;
+}
+
+.footer-bottom a:hover {
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-section {
+        min-width: 100%;
+    }
+
+    .footer-logo {
+        width: 100px;
+    }
+
+    .footer-section form {
+        max-width: 100%;
+    }
+}

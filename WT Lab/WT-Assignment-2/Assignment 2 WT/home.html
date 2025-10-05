@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moonstone Educational Academy</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            if (!name || !email || !message) {
+                alert('All fields are required. Please fill them out.');
+                return;
+            }
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+
+            alert(`Thank you, ${name}! Your message has been sent successfully.`);
+        });
+
+        document.getElementById('viewMoreBtn').addEventListener('click', function() {
+            const confirmView = confirm('Do you want to view more achievements?');
+            if (confirmView) {
+                prompt('Tell us what achievement you are interested in:');
+                alert('Thank you for your interest! We will update you soon.');
+            } else {
+                alert('No problem! Explore our other sections.');
+            }
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Moonstone Educational Academy</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#achievement">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="hero">
+            <img src="Home.jpeg" alt="Moonstone Academy">
+            <div class="hero-text">
+                <h2>Shaping Futures, Building Dreams</h2>
+                <p>Empowering students since 1989</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <div class="about-container">
+            <div class="about-image">
+                <img src="AboutImage.jpg" alt="Inside Moonstone Academy">
+            </div>
+            <div class="about-text">
+                <p>At <strong>Moonstone Educational Academy</strong>, we believe in nurturing young minds and helping students achieve academic excellence. Established in <strong>1989</strong>, we have shaped the futures of over <strong>6,000 students</strong>, guiding them towards success.</p>
+                <p>Our institution is built on the foundation of <strong>dedication, innovation, and personalized learning</strong>. We provide state-of-the-art facilities, experienced educators, and a dynamic learning environment that fosters both academic and personal growth.</p>
+            </div>
+        </div>
+    
+        <div class="why-choose-us">
+            <h3>Why Choose Us?</h3>
+            <ul>
+                <li><strong>Experienced Faculty:</strong> Highly qualified educators with years of expertise.</li>
+                <li><strong>Modern Curriculum:</strong> A blend of traditional and modern teaching methodologies.</li>
+                <li><strong>Global Exposure:</strong> Student exchange programs and international collaborations.</li>
+                <li><strong>Comprehensive Support:</strong> Career counseling, scholarships, and extra-curricular activities.</li>
+            </ul>
+        </div>
+    </section>
+    
+    
+
+    <section id="achievement">
+        <h2>Our Achievements</h2>
+        <p>Celebrating our success and commitment to excellence over the years.</p>
+        <div class="achievement-slider">
+            <div class="achievement-container">
+                <div class="achievement-card">
+                    <h3>Best Education Award</h3>
+                    <p>Received the prestigious award for academic excellence in 2022.</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>100% Success Rate</h3>
+                    <p>All our students passed with distinction in 2023.</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>Global Recognition</h3>
+                    <p>Collaborated with international universities for student exchange programs.</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>6000+ Successful Graduates</h3>
+                    <p>Empowered over 6000 students to achieve their dreams since 1989.</p>
+                </div>
+                <div class="achievement-card more-achievements">
+                    <h3>Our Best Faculty Mentor</h3>
+                    <p>Recognized for outstanding mentorship and contribution to education.</p>
+                </div>
+                <div class="achievement-card more-achievements">
+                    <h3>National Innovation Award</h3>
+                    <p>Won for excellence in modern teaching methodologies.</p>
+                </div>
+            </div>
+        </div>
+        <button id="viewMoreBtn">View More</button>
+    </section>
+    
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+    
+        <div class="contact-container">
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353153186!3d-37.81627977975178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d43f1f1f1f1%3A0xf0f0f0f0f0f0f0f!2sYour%20Academy%20Location!5e0!3m2!1sen!2sin!4v1700000000000"
+                    width="100%" height="400" style="border:0; border-radius: 20px;" allowfullscreen="" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+    
+            <form id="contactForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+    
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+    
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+    
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h2>Moonstone Academy</h2>
+                <p>Subscribe to our newsletter for the latest updates on features and releases.</p>
+                <form>
+                    <input type="email" placeholder="Your email here" required>
+                    <button type="submit">Join</button>
+                </form>
+                <p>By subscribing, you consent to our Privacy Policy and agree to receive updates.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#tutors">Our Tutors</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#blog">Blog Posts</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <ul>
+                    <li><a href="#">Facebook Page</a></li>
+                    <li><a href="#">Instagram Feed</a></li>
+                    <li><a href="#">Twitter Account</a></li>
+                    <li><a href="#">LinkedIn Profile</a></li>
+                    <li><a href="#">YouTube Channel</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Stay Updated</h3>
+                <ul>
+                    <li><a href="#">Facebook Page</a></li>
+                    <li><a href="#">Instagram Feed</a></li>
+                    <li><a href="#">Twitter Account</a></li>
+                    <li><a href="#">LinkedIn Profile</a></li>
+                    <li><a href="#">YouTube Channel</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Moonstone Academy. All rights reserved.</p>
+            <p>
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms of Use</a> |
+                <a href="#">Cookie Settings</a> |
+                Design and Developed by <a href="#">Prasad Gaikwad</a>
+            </p>
+        </div>
+    </footer>
+
+    
+    
+</body>
+</html>
